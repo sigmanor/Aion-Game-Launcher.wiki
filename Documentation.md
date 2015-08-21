@@ -14,4 +14,9 @@ Attention! The launcher is not able to download or update the game.
 ![](http://i.imgur.com/rzBFoDR.png)
 
 ## Getting Started
+
 When you first start, path to you Aion game folder will be found automatically (if you have installed the official lanuchera). If for some reason this did not happen, you need to go to **Menu> Settings** and click on the button with the folder icon near the **Game Folder** field, and then select the folder with the game. After this launcher is ready to start the game.
+
+## Multiple-accounts management
+
+## Additionally
